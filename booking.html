@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>حجز موعد | ورشة عباد الرحمن لصيانة السيارات</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>ورشة عباد الرحمن لصيانة السيارات</h1>
+
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="services.html">خدماتنا</a>
+            <a href="booking.html">حجز موعد</a>
+            <a href="contact.html">من نحن والتواصل</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <h2>حجز موعد الصيانة</h2>
+
+        <p>يرجى تعبئة البيانات التالية لحجز موعد في ورشتنا</p>
+
+        <form>
+
+            <fieldset>
+
+                <legend>معلومات العميل :</legend>
+
+                <label for="name">الاسم الكامل:</label>
+                <input type="text" id="name" name="name" required>
+
+                <br><br>
+
+                <label for="phone">رقم الهاتف:</label>
+                <input type="tel" id="phone" name="phone" required>
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+
+                <legend>معلومات السيارة : </legend>
+
+                <label for="car">نوع السيارة:</label>
+                <input type="text" id="car" name="car" required>
+
+                <br><br>
+
+                <label for="model">موديل السيارة:</label>
+                <input type="text" id="model" name="model" required>
+
+                <br><br>
+
+                <label for="year">سنة الصنع:</label>
+                <input type="number" id="year" name="year">
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+
+                <legend>تفاصيل الحجز :</legend>
+
+                <label for="service">اختر الخدمة:</label>
+
+                <select id="service" name="service" required>
+
+                    <option value="">-- اختر الخدمة --</option>
+
+                    <option value="engine">صيانة المحرك</option>
+
+                    <option value="oil">تبديل الزيت والفلاتر</option>
+
+                    <option value="computer">فحص السيارات على الكمبيوتر</option>
+
+                </select>
+
+                <br><br>
+
+                <label for="date">تاريخ الموعد:</label>
+                <input type="date" id="date" name="date" required>
+
+                <br><br>
+
+                <label for="time">وقت الموعد:</label>
+                <input type="time" id="time" name="time" required>
+
+                <br><br>
+
+                <label for="problem">وصف المشكلة:</label>
+
+                <br>
+
+                <textarea id="problem" name="problem" rows="5" cols="35"></textarea>
+
+            </fieldset>
+
+            <br>
+
+            <button type="submit">إرسال طلب الحجز</button>
+
+        </form>
+
+    </main>
+
+
+</body>
+
+</html>

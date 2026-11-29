@@ -1,0 +1,194 @@
+
+/* إعدادات الصفحة العامة */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    background-color: #f4f5f7;
+    color: #222;
+    line-height: 1.8;
+}
+
+/* رأس الموقع */
+
+header {
+    background-color: #17212b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* قائمة التنقل */
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 17px;
+}
+
+/* تأثير عند مرور الماوس */
+
+nav a:hover {
+    color: #e63946;
+}
+
+/* المحتوى الرئيسي */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* الأقسام */
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+/* العناوين */
+
+h2 {
+    color: #e63946;
+    margin-bottom: 15px;
+}
+
+/* الأزرار والروابط */
+
+button,
+section a {
+    display: inline-block;
+    background-color: #e63946;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* تذييل الموقع */
+
+footer {
+    background-color: #17212b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* تصميم الهيدر */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #17212b;
+}
+
+/* الشعار */
+
+.logo h2 {
+    color: white;
+    margin: 0;
+}
+
+.logo p {
+    color: #e63946;
+    text-align: center;
+}
+
+/* قائمة التنقل */
+
+.header nav {
+    margin: 0;
+}
+
+.header nav a {
+    margin: 0 8px;
+}
+
+/* معلومات التواصل */
+
+.header-contact {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+}
+
+/* زر الحجز */
+
+.btn-book {
+    background-color: #e63946;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* القسم الترحيبي */
+
+.hero {
+    min-height: 400px;
+    background: linear-gradient(
+        to left,
+        #17212b,
+        #34495e
+    );
+
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    border-radius: 12px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content h1 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero-content h2 {
+    color: #e63946;
+    font-size: 26px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-services {
+    background-color: white;
+    color: #17212b;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
