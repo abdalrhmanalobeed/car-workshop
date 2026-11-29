@@ -32,7 +32,7 @@
 
         <p>يرجى تعبئة البيانات التالية لحجز موعد في ورشتنا</p>
 
-        <form>
+       <form id="bookingForm">
 
             <fieldset>
 
@@ -117,7 +117,22 @@
 
     </main>
 
-
+<script>
+document.getElementById("bookingForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var f = e.target;
+    var msg =
+        "حجز موعد جديد" + "\n" +
+        "الاسم: " + f.name.value + "\n" +
+        "الهاتف: " + f.phone.value + "\n" +
+        "السيارة: " + f.car.value + " " + f.model.value + " " + f.year.value + "\n" +
+        "الخدمة: " + f.service.options[f.service.selectedIndex].text + "\n" +
+        "التاريخ: " + f.date.value + "\n" +
+        "الوقت: " + f.time.value + "\n" +
+        "المشكلة: " + f.problem.value;
+    window.open("https://wa.me/963998660761?text=" + encodeURIComponent(msg), "_blank");
+});
+</script>
 </body>
 
 </html>
